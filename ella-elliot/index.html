@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ella+elliot — Sample Homepage</title><meta name="description" content="ella+elliot, Etobicoke. Modern kids furniture — online only, warehouse visits by appointment."><style>
+:root{--acc:#f2b705;--accfg:#231a00;--bg:#fdf9f2;--fg:#22303a;--card:#fff;--line:#e9dfd0;--sky:#bfe0ea}
+*{box-sizing:border-box;margin:0}body{font-family:Inter,-apple-system,Arial,sans-serif;background:#16222b;color:#fff}
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px 112px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-out forwards}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,35,.30),transparent 32%,rgba(10,25,35,.88))}
+.hero>*{position:relative;z-index:2;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.pill{align-self:flex-start;background:rgba(255,255,255,.92);color:#22303a;font-size:11px;font-weight:800;letter-spacing:.22em;padding:9px 14px;border-radius:999px}
+.k{letter-spacing:.35em;font-size:11px;font-weight:800;margin-top:22px}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(54px,14vw,98px);line-height:.98;margin:14px 0;animation-delay:.15s}
+.sub{font-size:18px;line-height:1.65;opacity:.96;animation-delay:.3s;max-width:560px}
+.online{margin-top:20px;display:inline-flex;align-self:flex-start;gap:10px;align-items:center;background:var(--acc);color:var(--accfg);font-weight:900;font-size:16px;padding:14px 20px;border-radius:16px;animation-delay:.45s}
+.online small{display:block;font-weight:700;font-size:13px;opacity:.85}
+main{padding:40px 24px 40px;max-width:880px;margin:auto;background:var(--bg);color:var(--fg)}
+h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:36px;margin-bottom:16px}
+.lead{line-height:1.8;opacity:.85;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:.3s}.card:hover{transform:translateY(-4px)}
+.card b{font-size:21px;font-family:'Playfair Display',Georgia,serif;font-weight:400}.card span{display:block;opacity:.72;margin-top:8px;line-height:1.6;font-size:14px}
+.photo{border-radius:24px;overflow:hidden;margin:26px 0}.photo img{width:100%;height:340px;object-fit:cover;display:block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;counter-reset:s}
+.step{background:#eef6f8;border:1px solid #d7e9ee;border-radius:22px;padding:24px;line-height:1.65;font-size:15px}
+.step b{display:block;font-size:17px;margin-bottom:6px}
+.info{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;line-height:2}
+.info .warn{background:#fff4d6;border:1px solid #f2d98a;border-radius:14px;padding:12px 16px;line-height:1.6;margin-top:12px;font-weight:700}
+.callbar{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;display:block;text-align:center;background:var(--acc);color:var(--accfg);padding:18px;border-radius:999px;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+footer{padding:8px 24px 110px;font-size:11px;opacity:.65;line-height:1.7;background:var(--bg);color:var(--fg);max-width:880px;margin:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></head><body>
+<header class="hero"><img src="https://images.unsplash.com/photo-1567016526105-22da7c13161a?w=1600&q=80&auto=format&fit=crop" alt="Modern furniture in a bright room">
+<div class="pill">SAMPLE HOMEPAGE · ETOBICOKE</div>
+<div class="k">MODERN KIDS FURNITURE</div>
+<h1>ella+elliot</h1>
+<p class="sub">Beautiful, modern furniture for babies, kids and the rooms they grow up in — shop from home, no trip across the city.</p>
+<div class="online">🛒 Online only<small>Warehouse visits by appointment — please call first</small></div>
+</header>
+<main>
+<h2>Shop by room</h2>
+<p class="lead">From the first nursery to a big-kid bedroom, pieces designed to look good in your home and stand up to real family life.</p>
+<div class="grid">
+<div class="card"><b>Nursery</b><span>Cribs and first-room pieces for your newest arrival</span></div>
+<div class="card"><b>Kids' Bedrooms</b><span>Beds and bedroom furniture that grows with them</span></div>
+<div class="card"><b>Storage</b><span>Dressers and storage that keeps the room calm</span></div>
+<div class="card"><b>Play &amp; Learn</b><span>Tables, chairs and pieces for playtime and homework</span></div>
+</div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=1400&q=80&auto=format&fit=crop" alt="Baby playing with soft toys"></div>
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><b>1 · Shop online</b>Browse and order from home — we're online only, so there's no walk-in store to drive to.</div>
+<div class="step"><b>2 · Questions? Call us</b>Not sure about size, finish or delivery? Call <a href="tel:+14168507890" style="color:inherit;font-weight:800">416-850-7890</a> and we'll help.</div>
+<div class="step"><b>3 · Warehouse by appointment</b>Need to visit the warehouse? Book a time with us first so someone is ready for you.</div>
+</div>
+<h2 style="margin-top:36px">Visit &amp; contact</h2>
+<div class="info"><b>ella+elliot</b><br>237 Norseman St, Etobicoke, ON<br><a href="tel:+14168507890" style="color:inherit;font-weight:800">416-850-7890</a>
+<div class="warn">⚠️ Online only — please don't just drive over. Warehouse visits are by appointment only. Call us and we'll set up your visit.</div></div>
+</main>
+<footer>Sample homepage prepared for ella+elliot. Not the official website. Photos are stand-ins (Unsplash) and details can be replaced with the owner's.</footer>
+<a class="callbar" href="tel:+14168507890">📞 Call 416-850-7890 · Book an appointment</a></body></html>

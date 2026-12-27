@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Herbishh Salon — Sample Homepage 示範主頁</title><meta name="description" content="Herbishh Salon, Markham. 剪髮、染髮、造型 Hair cuts, colour and styling. 4361 Hwy 7 Unit 3, 905-604-1628."><style>
+:root{--acc:#e5638c;--accfg:#fff;--bg:#fdf6f4;--fg:#33202a;--card:#fff;--line:#f0dcd8}
+*{box-sizing:border-box;margin:0}body{font-family:Inter,-apple-system,"PingFang TC","Microsoft JhengHei",Arial,sans-serif;background:#241219;color:#fff}
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px 112px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-out forwards}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,8,18,.28),transparent 32%,rgba(30,8,18,.88))}
+.hero>*{position:relative;z-index:2;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.pill{align-self:flex-start;background:rgba(255,255,255,.92);color:#33202a;font-size:11px;font-weight:800;letter-spacing:.22em;padding:9px 14px;border-radius:999px}
+.k{letter-spacing:.35em;font-size:11px;font-weight:800;margin-top:22px}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(52px,13vw,96px);line-height:1.02;margin:14px 0;animation-delay:.15s}
+.sub{font-size:18px;line-height:1.7;opacity:.96;animation-delay:.3s;max-width:560px}
+.trust{margin-top:18px;font-weight:800;letter-spacing:.06em;font-size:15px;animation-delay:.45s}
+main{padding:40px 24px 40px;max-width:880px;margin:auto;background:var(--bg);color:var(--fg)}
+h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:34px;margin-bottom:16px}
+h2 small{display:block;font-family:Inter,sans-serif;font-size:13px;letter-spacing:.25em;opacity:.55;margin-top:6px;font-weight:800}
+.lead{line-height:1.85;opacity:.85;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:.3s}.card:hover{transform:translateY(-4px)}
+.card b{font-size:21px;font-family:'Playfair Display',Georgia,serif;font-weight:400}.card span{display:block;opacity:.72;margin-top:8px;line-height:1.65;font-size:14px}
+.photo{border-radius:24px;overflow:hidden;margin:26px 0}.photo img{width:100%;height:340px;object-fit:cover;display:block}
+.info{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;line-height:2}
+.info .warn{background:#fdeef3;border:1px solid #f3c3d2;border-radius:14px;padding:12px 16px;line-height:1.7;margin-top:12px;font-weight:700}
+.callbar{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;display:block;text-align:center;background:var(--acc);color:var(--accfg);padding:18px;border-radius:999px;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+footer{padding:8px 24px 110px;font-size:11px;opacity:.65;line-height:1.7;background:var(--bg);color:var(--fg);max-width:880px;margin:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></head><body>
+<header class="hero"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1600&q=80&auto=format&fit=crop" alt="Hair salon interior 髮型屋內貌">
+<div class="pill">SAMPLE HOMEPAGE 示範主頁 · MARKHAM 萬錦</div>
+<div class="k">HAIR SALON · 髮型屋</div>
+<h1>Herbishh<br>Salon</h1>
+<p class="sub">剪出啱你嘅髮型，染出你想要嘅顏色。<br>Walk out feeling like yourself — only better.</p>
+<p class="trust">✂️ 剪髮 · 染髮 · 造型 · 護髮<br>Cuts · Colour · Styling · Treatments</p>
+</header>
+<main>
+<h2>服務 Services</h2>
+<p class="lead">唔知揀咩髮型好？打電話嚟傾吓，我哋會按你嘅髮質同生活習慣俾意見，唔會硬銷。Not sure what suits you? Call us — honest advice for your hair type and your life, no hard sell.</p>
+<div class="grid">
+<div class="card"><b>剪髮 Haircuts</b><span>女士、男士剪髮，剪出易打理嘅髮型<br>Cuts that are easy to live with</span></div>
+<div class="card"><b>染髮 Colour</b><span>全染、挑染、補染，顏色自然有光澤<br>Full colour, highlights and touch-ups</span></div>
+<div class="card"><b>造型 Styling</b><span>吹頭造型，約會、影相、重要場合都啱<br>Blowouts and styling for any occasion</span></div>
+<div class="card"><b>護髮 Treatments</b><span>修護受損髮質，頭髮順滑返晒<br>Care for dry or damaged hair</span></div>
+</div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1400&q=80&auto=format&fit=crop" alt="Hair styling 吹頭造型"></div>
+<h2>點解揀我哋 Why Herbishh</h2>
+<p class="lead">我哋喺 Markham Highway 7，泊車方便，中英文都溝通到。坐低、放鬆，頭髮交俾我哋。We're on Highway 7 in Markham, easy to reach, and happy to help in Chinese or English. Sit back, relax — your hair is in good hands.</p>
+<h2 style="margin-top:36px">地址及預約 Visit &amp; Book</h2>
+<div class="info"><b>Herbishh Salon</b><br>4361 Hwy 7, Unit 3, Markham, ON<br><a href="tel:+19056041628" style="color:inherit;font-weight:800">905-604-1628</a>
+<div class="warn">🕐 營業時間請致電查詢，預約優先。<br>Please call for today's hours — appointments recommended.</div></div>
+</main>
+<footer>Sample homepage prepared for Herbishh Salon. Not the official website. 示範主頁，並非官方網站。Photos are stand-ins (Unsplash) and details can be replaced with the owner's.</footer>
+<a class="callbar" href="tel:+19056041628">📞 致電預約 Call 905-604-1628</a></body></html>
