@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kabalen Restaurant — Sample Homepage</title><meta name="description" content="Kabalen Restaurant, 3778 Bathurst St, North York, ON. Call 647-352-7222."><style>:root{--acc:#c2410c;--accfg:#fff;--bg:#fdf6ec;--fg:#2b1d14;--card:#fff;--line:#eadfd2}*{box-sizing:border-box;margin:0}body{font-family:Inter,-apple-system,Arial,sans-serif;background:#140d08;color:#fff}
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px 112px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-out forwards}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.30),transparent 32%,rgba(0,0,0,.88))}
+.hero>*{position:relative;z-index:2;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.k{letter-spacing:.32em;font-size:11px;font-weight:800}.hero h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(52px,14vw,96px);line-height:.98;margin:14px 0;animation-delay:.15s}
+.sub{font-size:18px;line-height:1.6;opacity:.96;animation-delay:.3s;max-width:560px}
+.pill{display:inline-block;margin-top:18px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(6px);padding:10px 16px;border-radius:999px;font-weight:800;font-size:14px;animation-delay:.45s}
+main{padding:40px 24px 40px;max-width:900px;margin:auto;background:var(--bg);color:var(--fg)}
+h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:36px;margin-bottom:16px}
+.lead{line-height:1.8;opacity:.85;margin-bottom:22px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:.3s}.card:hover{transform:translateY(-4px)}
+.card b{font-size:22px;font-family:'Playfair Display',Georgia,serif}.card span{display:block;opacity:.72;margin-top:8px;line-height:1.6;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px}
+.gallery img{width:100%;height:210px;object-fit:cover;border-radius:20px}
+.info{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;line-height:1.9}
+.info table{width:100%;border-collapse:collapse}.info td{padding:4px 0}.info td:last-child{text-align:right;font-weight:700}
+.cta{display:block;text-align:center;margin-top:22px;background:var(--acc);color:var(--accfg);padding:18px;border-radius:999px;text-decoration:none;font-weight:900;font-size:17px}
+.callbar{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;display:block;text-align:center;background:var(--acc);color:var(--accfg);padding:18px;border-radius:999px;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+footer{padding:20px 24px 100px;font-size:11px;opacity:.65;line-height:1.7;background:var(--bg);color:var(--fg);max-width:900px;margin:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></head><body>
+<header class="hero"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600&q=80&auto=format&fit=crop" alt="Filipino grilled feast to share"><div class="k">SAMPLE HOMEPAGE · NORTH YORK</div><h1>Kabalen<br>Restaurant</h1><p class="sub">Filipino food made for sharing — kamayan feasts, party trays, and home-style favourites on Bathurst.</p><div><span class="pill">3778 Bathurst St · 647-352-7222</span></div></header>
+<main><h2>Made to share</h2><p class="lead">Gather around the table. Kabalen serves Filipino comfort food in North York — bring family, bring friends, and call ahead for party trays for your next celebration.</p><div class="grid"><div class="card"><b>Kamayan Feast</b><span>A shared Filipino feast, laid out for the whole table. Call to plan yours.</span></div><div class="card"><b>Party Trays</b><span>Feeding a crowd? Call us about party trays for birthdays and gatherings.</span></div><div class="card"><b>Filipino Favourites</b><span>Home-style Filipino dishes, fresh from our kitchen. Call for today's menu.</span></div></div>
+<div class="gallery"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1600&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1600&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&q=80&auto=format&fit=crop" alt="" loading="lazy"></div>
+<h2 style="margin-top:38px">Visit us</h2><div class="info"><b>Kabalen Restaurant</b><br>3778 Bathurst St, North York, ON<br><a href="tel:+16473527222" style="color:inherit;font-weight:800">647-352-7222</a><table style="margin-top:12px"><tr><td>Sunday</td><td>9:00 AM – 9:00 PM</td></tr><tr><td>Monday – Wednesday</td><td>10:00 AM – 9:00 PM</td></tr><tr><td>Thursday – Saturday</td><td>Call for today's hours</td></tr></table></div>
+<a class="cta" href="tel:+16473527222">Call for Menu & Party Trays</a></main>
+<footer>Sample homepage prepared for Kabalen Restaurant. Not the official website. Photos are stand-ins and details can be replaced with the owner's.</footer><a class="callbar" href="tel:+16473527222">Call 647-352-7222</a></body></html>
