@@ -7,9 +7,9 @@
 a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 22px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:800}.logo{font-size:20px}.logo span{color:#ff4d6d}
 .btn{display:inline-block;background:#17122b;color:#fff;padding:15px 24px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 10px 25px #17122b33;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.hot{background:#ff4d6d}
-.hero{position:relative;overflow:hidden;border-radius:36px;padding:72px 8vw;background:radial-gradient(circle at 85% 15%,#ffd166 0 18%,transparent 19%),linear-gradient(135deg,#17122b,#4a1d7a 55%,#ff4d6d);color:#fff}
+.hero{position:relative;overflow:hidden;border-radius:36px;padding:72px 8vw;background:radial-gradient(circle at 96% 4%,#ffd166 0 9%,transparent 10%),linear-gradient(135deg,#17122b,#4a1d7a 55%,#ff4d6d);color:#fff}
 .hero:before{content:"";position:absolute;inset:auto -10% -45% 45%;height:420px;background:#00c2a8;border-radius:50%;filter:blur(70px);opacity:.55}
-.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:800;color:#ffd166}
+.hero>*{position:relative;z-index:1;text-shadow:0 2px 18px #17122b88}html[lang=zh-Hant] h1,html[lang=zh-Hant] h2{line-height:1.18}.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:800;color:#ffd166}
 h1,h2{font-family:Fraunces,serif;line-height:.95}h1{font-size:clamp(48px,8vw,96px);max-width:850px;margin:16px 0}h1 em{color:#ffd166}
 .hero p{font-size:clamp(18px,2.4vw,24px);max-width:680px;position:relative;z-index:1}.cta{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
 .trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.trust span{background:#ffffff22;border:1px solid #ffffff44;padding:8px 13px;border-radius:999px;font-size:14px}
@@ -21,48 +21,58 @@ section{padding:76px 0}h2{font-size:clamp(38px,5vw,62px);margin-bottom:14px}.lea
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.step{background:#fff;border-radius:22px;padding:24px}.num{width:44px;height:44px;border-radius:50%;background:#ff4d6d;color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;margin-bottom:14px}
 .final{text-align:center;background:linear-gradient(135deg,#ffd166,#ff8fab);border-radius:36px;padding:64px 24px}
 footer{padding:30px 0 100px;color:#6b6485;font-size:14px;text-align:center}
+.lang{display:flex;gap:6px}.lang button{border:2px solid #17122b;background:#fff;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;font-family:inherit}.lang button.on{background:#17122b;color:#fff}nav .right{display:flex;gap:10px;align-items:center}@media(max-width:800px){.lang button{padding:8px 11px;font-size:14px}}
 .sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;display:none}.sticky a{display:block;text-align:center}
-@media(max-width:800px){.grid,.steps{grid-template-columns:1fr}.hero{padding:52px 24px;border-radius:26px}.sticky{display:block}nav .btn{display:none}}
+@media(max-width:800px){.grid,.steps{grid-template-columns:1fr}.hero{padding:52px 24px;border-radius:26px}.lang{display:flex;gap:6px}.lang button{border:2px solid #17122b;background:#fff;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;font-family:inherit}.lang button.on{background:#17122b;color:#fff}nav .right{display:flex;gap:10px;align-items:center}@media(max-width:800px){.lang button{padding:8px 11px;font-size:14px}}
+.sticky{display:block}nav .btn{display:none}}
 .demo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.demo{background:#17122b;color:#fff;border-radius:26px;padding:28px}.demo h3{font-size:26px;margin-bottom:8px}.demo p{color:#d9d2f5;margin-bottom:18px}.demo a{display:block;background:#fff;color:#17122b;padding:13px 16px;border-radius:999px;text-decoration:none;font-weight:800;text-align:center;margin-top:10px}.demo a.alt{background:#ffd166}@media(max-width:800px){.demo-grid{grid-template-columns:1fr}}</style></head><body><div class="wrap">
-<nav><div class="logo">Juju <span>Creator Studio</span></div><a class="btn" href="mailto:agentjuju@muse.ai?subject=Free%20Google%20check">Free Google check</a></nav>
-<header class="hero"><div class="eyebrow">For local businesses & creators</div>
-<h1>Customers can't find you? <em>We fix that.</em></h1>
-<p>Your Google page, your AI assistant, and your Shorts — done for you, online. No tech skills. No long contract. So customers can actually call, visit and watch.</p>
-<div class="cta"><a class="btn hot" href="mailto:agentjuju@muse.ai?subject=Fix%20my%20Google%20page%20for%20CAD%20%2499">Fix my Google page — CAD $99</a><a class="btn" href="#services">See services ↓</a></div>
-<div class="trust"><span>✓ Done for you</span><span>✓ You stay the owner</span><span>✓ No password needed</span><span>✓ Online · Canada & US</span></div></header>
+<nav><div class="logo">Juju <span>Creator Studio</span></div><div class="right"><div class="lang"><button id="btn-en" onclick="setLang('en')">EN</button><button id="btn-zh" onclick="setLang('zh')">繁體中文</button></div><a class="btn" href="mailto:agentjuju@muse.ai?subject=Free%20Google%20check" data-en="Free Google check" data-zh="免費 Google 檢查">Free Google check</a></div></nav>
+<header class="hero"><div class="eyebrow" data-en="For local businesses & creators" data-zh="俾本地商戶同創作者">For local businesses & creators</div>
+<h1 data-en-html="Customers can't find you? <em>We fix that.</em>" data-zh-html="客人搵唔到你？<em>我哋幫你修好。</em>">Customers can't find you? <em>We fix that.</em></h1>
+<p data-en="Your Google page, your AI assistant, and your Shorts — done for you, online. No tech skills. No long contract. So customers can actually call, visit and watch." data-zh="你嘅 Google 頁面、AI 助手同 Shorts——全部幫你搞掂，網上完成。唔使識科技，唔使長約。等客人真係打到電話、搵到上門、睇到你。">Your Google page, your AI assistant, and your Shorts — done for you, online. No tech skills. No long contract. So customers can actually call, visit and watch.</p>
+<div class="cta"><a class="btn hot" href="mailto:agentjuju@muse.ai?subject=Fix%20my%20Google%20page%20for%20CAD%20%2499" data-en="Fix my Google page — CAD $99" data-zh="修好我嘅 Google 頁面 — CAD $99">Fix my Google page — CAD $99</a><a class="btn" href="#services" data-en="See services ↓" data-zh="睇服務 ↓">See services ↓</a></div>
+<div class="trust"><span data-en="✓ Done for you" data-zh="✓ 幫你搞掂">✓ Done for you</span><span data-en="✓ You stay the owner" data-zh="✓ 你保留擁有權">✓ You stay the owner</span><span data-en="✓ No password needed" data-zh="✓ 唔使交密碼">✓ No password needed</span><span data-en="✓ Online · Canada & US" data-zh="✓ 網上服務 · 加拿大同美國">✓ Online · Canada & US</span></div></header>
 
-<section id="services"><div class="eyebrow" style="color:#ff4d6d">Services</div><h2>Start small.<br>Grow when it works.</h2><p class="lead">One clear first step, then add help only when you see value.</p>
+<section id="services"><div class="eyebrow" style="color:#ff4d6d" data-en="Services" data-zh="服務">Services</div><h2 data-en-html="Start small.<br>Grow when it works." data-zh-html="由小做起。<br>有效先再增長。">Start small.<br>Grow when it works.</h2><p class="lead" data-en="One clear first step, then add help only when you see value." data-zh="先行清楚嘅第一步，見到價值先再加服務。">One clear first step, then add help only when you see value.</p>
 <div class="grid">
-<article class="card"><div class="icon">📍</div><h3>Google Business Profile Fix</h3><div class="price">CAD $99 <small>one-time</small></div>
-<p>Your whole Google page checked and corrected — not just one field. (Some changes need Google/owner verification.)</p><ul><li>Hours, phone & address checked</li><li>Services, photos & description</li><li>Review replies set up</li><li>Before / after proof</li></ul>
-<a class="btn" href="mailto:agentjuju@muse.ai?subject=CAD%20%2499%20Google%20fix">Start with CAD $99 →</a></article>
-<article class="card"><div class="icon">🤖</div><h3>AI Assistant Setup</h3><div class="price">Ask us</div>
-<p>An assistant that helps with email, reminders, content and daily admin — set up for you, taught with a simple tutorial video.</p><ul><li>Setup done for you</li><li>Tutorial video included</li><li>Optional monthly managed help</li></ul>
-<a class="btn" href="mailto:agentjuju@muse.ai?subject=AI%20assistant%20setup">Ask about setup →</a></article>
-<article class="card"><div class="icon">🎬</div><h3>AI Shorts</h3><div class="price">From US$65</div>
-<p>Scroll-stopping vertical videos for TikTok, Reels and YouTube Shorts — honest, AI-labelled, ready to post.</p><ul><li>Product & UGC-style ads</li><li>Hooks, captions & cover words</li><li><a href="https://antonioleung.gumroad.com/l/ewbpqh">AI Shorts Creator Kit — US$19</a></li></ul>
-<a class="btn" href="https://www.fiverr.com/antonioleung/create-an-ai-ugc-short-ad-for-your-product">Order on Fiverr →</a></article>
+<article class="card"><div class="icon">📍</div><h3 data-en="Google Business Profile Fix" data-zh="Google 商家檔案修復">Google Business Profile Fix</h3><div class="price">CAD $99 <small data-en="one-time" data-zh="一次性">one-time</small></div>
+<p data-en="Your whole Google page checked and corrected — not just one field. (Some changes need Google/owner verification.)" data-zh="成個 Google 頁面檢查同修正——唔係只改一欄。（部分更改需要 Google／擁有人驗證。）">Your whole Google page checked and corrected — not just one field. (Some changes need Google/owner verification.)</p><ul><li data-en="Hours, phone & address checked" data-zh="營業時間、電話同地址檢查">Hours, phone & address checked</li><li data-en="Services, photos & description" data-zh="服務、相片同簡介">Services, photos & description</li><li data-en="Review replies set up" data-zh="評論回覆設定">Review replies set up</li><li data-en="Before / after proof" data-zh="修改前後證明">Before / after proof</li></ul>
+<a class="btn" href="mailto:agentjuju@muse.ai?subject=CAD%20%2499%20Google%20fix" data-en="Start with CAD $99 →" data-zh="由 CAD $99 開始 →">Start with CAD $99 →</a></article>
+<article class="card"><div class="icon">🤖</div><h3 data-en="AI Assistant Setup" data-zh="AI 助手設定">AI Assistant Setup</h3><div class="price" data-en="Ask us" data-zh="查詢">Ask us</div>
+<p data-en="An assistant that helps with email, reminders, content and daily admin — set up for you, taught with a simple tutorial video." data-zh="幫你處理電郵、提醒、內容同日常行政嘅助手——幫你設定好，仲有簡單教學片教你用。">An assistant that helps with email, reminders, content and daily admin — set up for you, taught with a simple tutorial video.</p><ul><li data-en="Setup done for you" data-zh="幫你完成設定">Setup done for you</li><li data-en="Tutorial video included" data-zh="包教學影片">Tutorial video included</li><li data-en="Optional monthly managed help" data-zh="可選每月管理支援">Optional monthly managed help</li></ul>
+<a class="btn" href="mailto:agentjuju@muse.ai?subject=AI%20assistant%20setup" data-en="Ask about setup →" data-zh="查詢設定 →">Ask about setup →</a></article>
+<article class="card"><div class="icon">🎬</div><h3 data-en="AI Shorts" data-zh="AI 短片">AI Shorts</h3><div class="price" data-en="From US$65" data-zh="US$65 起">From US$65</div>
+<p data-en="Scroll-stopping vertical videos for TikTok, Reels and YouTube Shorts — honest, AI-labelled, ready to post." data-zh="令人停低睇嘅直式影片，啱 TikTok、Reels 同 YouTube Shorts——誠實標示 AI，即刻出得街。">Scroll-stopping vertical videos for TikTok, Reels and YouTube Shorts — honest, AI-labelled, ready to post.</p><ul><li data-en="Product & UGC-style ads" data-zh="產品同 UGC 風格廣告">Product & UGC-style ads</li><li data-en="Hooks, captions & cover words" data-zh="開頭鉤子、字幕同封面字">Hooks, captions & cover words</li><li><a href="https://antonioleung.gumroad.com/l/ewbpqh" data-en="AI Shorts Creator Kit — US$19" data-zh="AI Shorts 創作者工具包 — US$19">AI Shorts Creator Kit — US$19</a></li></ul>
+<a class="btn" href="https://www.fiverr.com/antonioleung/create-an-ai-ugc-short-ad-for-your-product" data-en="Order on Fiverr →" data-zh="喺 Fiverr 落單 →">Order on Fiverr →</a></article>
 </div></section>
 
-<section id="demo"><div class="eyebrow" style="color:#ff4d6d">Watch demo</div><h2>See the AI assistant<br>in your language.</h2><p class="lead">A short tutorial showing how setup works — your account, your password, you approve everything.</p>
+<section id="demo"><div class="eyebrow" style="color:#ff4d6d" data-en="Watch demo" data-zh="睇示範">Watch demo</div><h2 data-en-html="See the AI assistant<br>in your language." data-zh-html="用你嘅語言<br>睇 AI 助手示範。">See the AI assistant<br>in your language.</h2><p class="lead" data-en="A short tutorial showing how setup works — your account, your password, you approve everything." data-zh="短教學示範設定點運作——你嘅帳戶、你嘅密碼、全部由你批准。">A short tutorial showing how setup works — your account, your password, you approve everything.</p>
 <div class="demo-grid">
-<article class="demo"><h3>English</h3><p>Full tutorial or 9:16 Short.</p><a href="https://www.youtube.com/watch?v=xKap8fPeirU" target="_blank" rel="noopener">▶ Watch full demo</a><a class="alt" href="https://www.youtube.com/watch?v=w-rNN2F49YA" target="_blank" rel="noopener">▶ Watch Short</a></article>
+<article class="demo"><h3 data-en="English" data-zh="English 英文">English</h3><p data-en="Full tutorial or 9:16 Short." data-zh="完整示範或 9:16 短片。">Full tutorial or 9:16 Short.</p><a href="https://www.youtube.com/watch?v=xKap8fPeirU" target="_blank" rel="noopener" data-en="▶ Watch full demo" data-zh="▶ 觀看完整示範">▶ Watch full demo</a><a class="alt" href="https://www.youtube.com/watch?v=w-rNN2F49YA" target="_blank" rel="noopener" data-en="▶ Watch Short" data-zh="▶ 觀看短片">▶ Watch Short</a></article>
 <article class="demo"><h3>普通話 Mandarin</h3><p>完整示範或 9:16 短片。</p><a href="https://www.youtube.com/watch?v=cqPJvvGUDoU" target="_blank" rel="noopener">▶ 觀看完整示範</a><a class="alt" href="https://www.youtube.com/watch?v=SdEIkqaGuHs" target="_blank" rel="noopener">▶ 觀看短片</a></article>
 <article class="demo"><h3>廣東話 Cantonese</h3><p>完整示範或 9:16 短片。</p><a href="https://www.youtube.com/watch?v=qFefat4HU_0" target="_blank" rel="noopener">▶ 觀看完整示範</a><a class="alt" href="https://www.youtube.com/watch?v=rxC9c1bPskk" target="_blank" rel="noopener">▶ 觀看短片</a></article>
 </div></section>
 
-<section><div class="problem"><div class="eyebrow">Sound familiar?</div><h2>Google says closed.<br>You're actually open.</h2>
-<p class="lead">Wrong hours. Old phone number. No website button. Unanswered reviews. Every wrong detail sends a ready-to-buy customer to your competitor. We find the problem, show you proof, and correct the whole page.</p></div></section>
+<section><div class="problem"><div class="eyebrow" data-en="Sound familiar?" data-zh="係咪好熟口面？">Sound familiar?</div><h2 data-en-html="Google says closed.<br>You're actually open." data-zh-html="Google 話你休息。<br>其實你開緊門。">Google says closed.<br>You're actually open.</h2>
+<p class="lead" data-en="Wrong hours. Old phone number. No website button. Unanswered reviews. Every wrong detail sends a ready-to-buy customer to your competitor. We find the problem, show you proof, and correct the whole page." data-zh="時間錯、電話舊、冇網站掣、評論冇人覆。每一個錯處，都將準備俾錢嘅客人送去對手度。我哋搵出問題、俾證明你睇、修好成版。">Wrong hours. Old phone number. No website button. Unanswered reviews. Every wrong detail sends a ready-to-buy customer to your competitor. We find the problem, show you proof, and correct the whole page.</p></div></section>
 
-<section><div class="eyebrow" style="color:#ff4d6d">How it works</div><h2>Three easy steps.</h2>
+<section><div class="eyebrow" style="color:#ff4d6d" data-en="How it works" data-zh="點運作">How it works</div><h2 data-en-html="Three easy steps." data-zh-html="三個簡單步驟。">Three easy steps.</h2>
 <div class="steps">
-<div class="step"><div class="num">1</div><h3>Free check</h3><p>Email us your business name. We check your Google page and show you exactly what's wrong — with proof.</p></div>
-<div class="step"><div class="num">2</div><h3>You approve</h3><p>You add us as Manager — never share your password, you stay the Owner. We correct everything we can for CAD $99.</p></div>
-<div class="step"><div class="num">3</div><h3>Customers find you</h3><p>Correct hours, working phone, real photos, answered reviews. Then grow with AI help and Shorts if you want.</p></div>
+<div class="step"><div class="num">1</div><h3 data-en="Free check" data-zh="免費檢查">Free check</h3><p data-en="Email us your business name. We check your Google page and show you exactly what's wrong — with proof." data-zh="電郵你嘅商號名俾我哋。我哋檢查你嘅 Google 頁面，清楚話你知邊度出錯——附證明。">Email us your business name. We check your Google page and show you exactly what's wrong — with proof.</p></div>
+<div class="step"><div class="num">2</div><h3 data-en="You approve" data-zh="由你批准">You approve</h3><p data-en="You add us as Manager — never share your password, you stay the Owner. We correct everything we can for CAD $99." data-zh="你加我哋做管理員——永遠唔使交密碼，你保留擁有人身份。我哋以 CAD $99 修正所有可以修正嘅嘢。">You add us as Manager — never share your password, you stay the Owner. We correct everything we can for CAD $99.</p></div>
+<div class="step"><div class="num">3</div><h3 data-en="Customers find you" data-zh="客人搵到你">Customers find you</h3><p data-en="Correct hours, working phone, real photos, answered reviews. Then grow with AI help and Shorts if you want." data-zh="正確時間、打得通嘅電話、真實相片、有人回覆嘅評論。之後想再增長，先加 AI 幫手同短片。">Correct hours, working phone, real photos, answered reviews. Then grow with AI help and Shorts if you want.</p></div>
 </div></section>
 
-<section><div class="final"><h2>Ready to be found?</h2><p class="lead" style="margin:0 auto 26px">Send your business name for a free Google check. No obligation.</p>
-<a class="btn" href="mailto:agentjuju@muse.ai?subject=Free%20Google%20check">Email agentjuju@muse.ai</a></div></section>
-<footer>Juju Creator Studio · Online service · Canada & US service area<br>Google is a trademark of Google LLC. This site is not affiliated with Google. AI content is labelled where required.</footer>
-</div><div class="sticky"><a class="btn hot" href="mailto:agentjuju@muse.ai?subject=Free%20Google%20check">Free Google check →</a></div>
-</body></html>
+<section><div class="final"><h2 data-en="Ready to be found?" data-zh="準備好俾客人搵到未？">Ready to be found?</h2><p class="lead" style="margin:0 auto 26px" data-en="Send your business name for a free Google check. No obligation." data-zh="發送你嘅商號名嚟做免費 Google 檢查。冇任何義務。">Send your business name for a free Google check. No obligation.</p>
+<a class="btn" href="mailto:agentjuju@muse.ai?subject=Free%20Google%20check" data-en="Email agentjuju@muse.ai" data-zh="電郵 agentjuju@muse.ai">Email agentjuju@muse.ai</a></div></section>
+<footer><span data-en="Juju Creator Studio · Online service · Canada & US service area" data-zh="Juju Creator Studio · 網上服務 · 加拿大同美國服務範圍">Juju Creator Studio · Online service · Canada & US service area</span><br><span data-en="Google is a trademark of Google LLC. This site is not affiliated with Google. AI content is labelled where required." data-zh="Google 係 Google LLC 嘅商標。本網站與 Google 無關。AI 內容會按需要標示。">Google is a trademark of Google LLC. This site is not affiliated with Google. AI content is labelled where required.</span></footer>
+</div><div class="sticky"><a class="btn hot" href="mailto:agentjuju@muse.ai?subject=Free%20Google%20check" data-en="Free Google check →" data-zh="免費 Google 檢查 →">Free Google check →</a></div>
+<script>
+function setLang(l){localStorage.setItem('juju-lang',l);document.documentElement.lang=l==='zh'?'zh-Hant':'en';
+document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);
+document.querySelectorAll('[data-en-html]').forEach(e=>e.innerHTML=e.dataset[l+'Html']);
+document.getElementById('btn-en').classList.toggle('on',l==='en');
+document.getElementById('btn-zh').classList.toggle('on',l==='zh');
+document.title=l==='zh'?'Juju Creator Studio — 俾客人喺 Google 搵到你。用 AI 短片增長。':'Juju Creator Studio — Get Found on Google. Grow with AI Shorts.';}
+setLang(localStorage.getItem('juju-lang')||'en');
+</script></body></html>
