@@ -2,13 +2,13 @@
 :root{--acc:#f2b705;--accfg:#231a00;--bg:#fdf9f2;--fg:#22303a;--card:#fff;--line:#e9dfd0;--sky:#bfe0ea}
 *{box-sizing:border-box;margin:0}body{font-family:Inter,-apple-system,Arial,sans-serif;background:#16222b;color:#fff}
 .hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px 112px;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-out forwards}
+.hero img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-out forwards}
 @keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
 .hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,35,.30),transparent 32%,rgba(10,25,35,.88))}
 .hero>*{position:relative;z-index:2;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
 @keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 .pill{align-self:flex-start;background:rgba(255,255,255,.92);color:#22303a;font-size:11px;font-weight:800;letter-spacing:.22em;padding:9px 14px;border-radius:999px}
-.k{letter-spacing:.35em;font-size:11px;font-weight:800;margin-top:22px}
+.k{text-shadow:0 1px 10px rgba(0,0,0,.95),0 0 3px rgba(0,0,0,.9);letter-spacing:.35em;font-size:11px;font-weight:800;margin-top:22px}
 .hero h1{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(54px,14vw,98px);line-height:.98;margin:14px 0;animation-delay:.15s}
 .sub{font-size:18px;line-height:1.65;opacity:.96;animation-delay:.3s;max-width:560px}
 .online{margin-top:20px;display:inline-flex;align-self:flex-start;gap:10px;align-items:center;background:var(--acc);color:var(--accfg);font-weight:900;font-size:16px;padding:14px 20px;border-radius:16px;animation-delay:.45s}
